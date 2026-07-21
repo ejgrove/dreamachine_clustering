@@ -1,0 +1,6 @@
+# Copy this file to config.yaml and enter paths only for datasets you are
+# authorized to access. Relative paths are resolved from the repository root.
+paths:
+  raw_images: null
+  preprocessed_images: null
+  attendance: null
