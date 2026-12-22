@@ -15,7 +15,6 @@ Preprocessing Data and Results:
 - [Cluster labels](data/cluster_labels.xlsx)
 - [DINOv2 feature vectors](embeddings/feature_vectors_dict_DM_full_dino_48_augmentations_05092024.pt)
 - Saved UMAP projections and the fitted HDBSCAN model in `outputs/`
-- Shared configuration, plotting, and relabelling functions in [utils.py](utils.py)
 
 ## Data availability
 
