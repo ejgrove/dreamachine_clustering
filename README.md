@@ -1,18 +1,16 @@
 # Clustering Analysis of Dreamachine Drawings
 
-This repository includes the code for “A Large-Scale Computer-Vision Mapping of the Geometric Structures of Stroboscopically-Induced Visual Hallucinations” (2026) by Ethan J. Grove, Trevor Hewitt, Anil K. Seth, Fiona Macpherson, and David J. Schwartzman.
+This repository includes the code for **“A Large-Scale Computer-Vision Mapping of the Geometric Structures of Stroboscopically-Induced Visual Hallucinations” (2026)**
 
 ## Repository contents
 
-The analysis pipeline consists of:
-
+Analysis:
 1. [Image preprocessing](notebooks/image_preprocessing.ipynb)
 2. [DINOv2 embedding](notebooks/DINOv2_embedding.ipynb)
 3. [PCA, UMAP, HDBSCAN clustering, and figure generation](notebooks/dm_cluster_main.ipynb)
 4. [Location and attendance analysis](notebooks/location_attendance_analysis.ipynb)
 
-Additional files include:
-
+Preprocessing Data and Results:
 - [Image preprocessing labels](data/image_preprocessing_labels.xlsx)
 - [Cluster labels](data/cluster_labels.xlsx)
 - [DINOv2 feature vectors](embeddings/feature_vectors_dict_DM_full_dino_48_augmentations_05092024.pt)
@@ -21,7 +19,7 @@ Additional files include:
 
 ## Data availability
 
-The source and preprocessed Dreamachine drawings are not redistributed with this repository because because they are under copyright. The attendance dataset is also not redistributed. The derived feature vectors from the drawings, cluster labels, and preprocessing metadata needed for the analyses are included.
+The source and preprocessed Dreamachine drawings are not redistributed with this repository because they are under copyright. The attendance dataset is also not redistributed. The derived feature vectors from the drawings, cluster labels, and preprocessing metadata needed for the analyses are included.
 
 ## Setup
 
