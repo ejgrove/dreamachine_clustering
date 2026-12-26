@@ -1,14 +1,13 @@
-# Clustering Analysis of Dreamachine Drawings
+# Code repository for **“A Large-Scale Computer-Vision Mapping of the Geometric Structures of Stroboscopically-Induced Visual Hallucinations” (2026)**
 
-This repository includes the code for **“A Large-Scale Computer-Vision Mapping of the Geometric Structures of Stroboscopically-Induced Visual Hallucinations” (2026)**
-
-## Repository contents
+## Contents
 
 Analysis:
 1. [Image preprocessing](notebooks/image_preprocessing.ipynb)
 2. [DINOv2 embedding](notebooks/DINOv2_embedding.ipynb)
-3. [PCA, UMAP, HDBSCAN clustering, and figure generation](notebooks/dm_cluster_main.ipynb)
-4. [Location and attendance analysis](notebooks/location_attendance_analysis.ipynb)
+  - Google Colab setup, run on an NVIDIA A100 GPU.
+4. [PCA, UMAP, HDBSCAN clustering, and figure generation](notebooks/dm_cluster_main.ipynb)
+5. [Location and attendance analysis](notebooks/location_attendance_analysis.ipynb)
 
 Preprocessing Data and Results:
 - [Image preprocessing labels](data/image_preprocessing_labels.xlsx)
@@ -18,12 +17,13 @@ Preprocessing Data and Results:
 
 ## Data availability
 
-The source and preprocessed Dreamachine drawings are not redistributed with this repository because they are under copyright. The attendance dataset is also not redistributed. The derived feature vectors from the drawings, cluster labels, and preprocessing metadata needed for the analyses are included.
+The source and preprocessed Dreamachine drawings are not redistributed with this repository because they are under copyright, but are available here <https://dreamachine.world>. The attendance dataset is also not redistributed. The feature vectors derived from the drawings, cluster labels, and preprocessing metadata needed for the analyses are included.
 
 ## Setup
 
-Configure conda to use conda-forge with strict channel priority, then create the project environment:
+Create project environment and install requirements from environment.yml. 
 
+For example, with conda:
 ```bash
 conda config --add channels conda-forge
 conda config --set channel_priority strict
@@ -37,15 +37,11 @@ Create a local configuration file:
 cp config.example.yaml config.yaml
 ```
 
-Then edit `config.yaml` and enter paths only for datasets you are authorized to access:
-
+Then edit `config.yaml` and enter paths for datasets:
+- The drawing paths are required only for image preprocessing and image-based visualizations. The attendance path is required only for the attendance section of the location and attendance notebook. The code for these analyses is included. 
 ```yaml
 paths:
   raw_images: /path/to/raw_images
   preprocessed_images: /path/to/preprocessed_images
   attendance: /path/to/attendance.xlsx
 ```
-
-The drawing paths are required only for image preprocessing and image-based visualizations. The attendance path is required only for the attendance section of the location and attendance notebook. The code for these analyses is included. 
-
-The DINOv2 embedding notebook retains its separate Google Colab setup. It was run on an NVIDIA A100 GPU and requires the image dataset to be run.
